@@ -54,20 +54,37 @@ You can also double-click `index.html` in your file browser. The envelope will a
 | Page stuck on envelope | Click the envelope, or press Enter while it is focused |
 | Port already in use | Use a different port: `./start.sh 3000` |
 
-## Customization
+## Customize your text
 
-Edit `index.html` to change:
+**All invitation text lives in one file:** `js/content.js`
 
-- Couple names (search for "Victoria" and "James")
-- Wedding date (update the date in HTML and `WEDDING_DATE` in `js/main.js`)
-- Venue addresses and schedule
-- Colors in `css/styles.css` (`:root` variables)
+Open it in any text editor, change the names, dates, venues, story, schedule, etc., save, and refresh your browser.
+
+```js
+couple: {
+  name1: 'Victoria',
+  name2: 'James',
+  ...
+},
+weddingDate: {
+  iso: '2026-06-14T16:00:00',  // countdown date & time
+  heroLine1: 'Saturday, the Fourteenth of June',
+  ...
+},
+```
+
+Use `\n` inside strings for line breaks (e.g. addresses).
+
+### Change colors & design
+
+Edit `css/styles.css` (`:root` variables at the top).
 
 ## File Structure
 
 ```
 ├── index.html          # Main invitation page
 ├── css/styles.css      # Lace theme & animations
+├── js/content.js       # ✏️ Edit all invitation text here
 ├── js/main.js          # Envelope, countdown, RSVP, music
 ├── assets/             # Lace SVG decorations
 ├── start.sh            # Mac/Linux start script
