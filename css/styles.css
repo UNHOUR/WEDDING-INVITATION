@@ -40,7 +40,7 @@ body {
   font-family: var(--font-body);
   font-weight: 300;
   color: var(--text);
-  background: var(--ivory);
+  background: var(--burgundy-deep);
   line-height: 1.7;
   overflow-x: hidden;
 }
@@ -51,14 +51,89 @@ body {
 }
 
 /* ============================================
-   Lace Utilities
+   Lace Canvas & Invitation Cards
    ============================================ */
 
+.lace-canvas {
+  background:
+    radial-gradient(ellipse at 20% 0%, rgba(114, 47, 55, 0.5) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 100%, rgba(92, 26, 46, 0.45) 0%, transparent 55%),
+    url('../assets/lace-pattern.svg') repeat,
+    linear-gradient(165deg, var(--burgundy-deep) 0%, var(--burgundy) 45%, var(--burgundy-light) 100%);
+  background-size: auto, auto, 120px 120px, auto;
+}
+
+.lace-canvas,
+.lace-canvas .section--cream,
+.lace-canvas .section--lace {
+  color: var(--text);
+}
+
+/* Lace invitation card — physical stationery feel */
+.lace-invitation {
+  position: relative;
+  max-width: 720px;
+  margin: 0 auto;
+  filter: drop-shadow(0 16px 48px rgba(20, 5, 12, 0.35));
+}
+
+.lace-invitation--hero {
+  max-width: 640px;
+}
+
+.lace-invitation__frame {
+  position: relative;
+  padding: 3.25rem 2.5rem 2.75rem;
+  background:
+    linear-gradient(180deg, rgba(255, 252, 248, 0.98) 0%, rgba(245, 237, 228, 0.96) 100%);
+  border-left: 1px solid rgba(201, 169, 98, 0.25);
+  border-right: 1px solid rgba(201, 169, 98, 0.25);
+}
+
+.lace-invitation__border {
+  position: absolute;
+  inset: 10px;
+  background: url('../assets/lace-frame-ornate.svg') center / 100% 100% no-repeat;
+  color: var(--gold);
+  pointer-events: none;
+  opacity: 0.9;
+}
+
+.lace-invitation--on-dark .lace-invitation__frame {
+  background: linear-gradient(180deg, rgba(253, 248, 243, 0.97) 0%, rgba(248, 240, 232, 0.95) 100%);
+}
+
+.lace-scallop {
+  height: 22px;
+  background: url('../assets/lace-scallop.svg') center / 100% 100% no-repeat;
+  color: var(--gold);
+  opacity: 0.85;
+}
+
+.lace-scallop--top {
+  margin-bottom: -1px;
+  transform: scaleY(-1);
+}
+
+.lace-scallop--bottom {
+  margin-top: -1px;
+}
+
+.lace-medallion {
+  width: 200px;
+  height: 56px;
+  margin: 0 auto 1.25rem;
+  background: url('../assets/lace-medallion.svg') center / contain no-repeat;
+  color: var(--gold);
+  opacity: 0.85;
+}
+
+/* Lace Utilities */
 .lace-divider {
   width: 100%;
-  max-width: 320px;
-  height: 40px;
-  margin: 1.5rem 0;
+  max-width: 360px;
+  height: 48px;
+  margin: 1.25rem 0 1.5rem;
   background: url('../assets/lace-border.svg') center / contain no-repeat;
   color: var(--gold);
 }
@@ -69,31 +144,29 @@ body {
 }
 
 .lace-divider--light {
-  color: var(--gold-light);
+  color: var(--burgundy-light);
   opacity: 0.8;
+}
+
+.lace-invitation--on-dark .lace-divider--light {
+  color: var(--gold);
+  opacity: 0.75;
 }
 
 .lace-corner {
   position: absolute;
-  width: 80px;
-  height: 80px;
+  width: 100px;
+  height: 100px;
   background: url('../assets/lace-corner.svg') center / contain no-repeat;
   color: var(--gold);
   pointer-events: none;
+  z-index: 2;
 }
 
-.lace-corner--tl { top: 12px; left: 12px; }
-.lace-corner--tr { top: 12px; right: 12px; transform: scaleX(-1); }
-.lace-corner--bl { bottom: 12px; left: 12px; transform: scaleY(-1); }
-.lace-corner--br { bottom: 12px; right: 12px; transform: scale(-1); }
-
-.lace-frame {
-  position: relative;
-  border: 1px solid rgba(201, 169, 98, 0.35);
-  padding: 3rem 2rem;
-  background: linear-gradient(135deg, rgba(253, 248, 243, 0.97) 0%, rgba(245, 237, 228, 0.95) 100%);
-  box-shadow: var(--shadow-soft), inset 0 0 60px rgba(201, 169, 98, 0.06);
-}
+.lace-corner--tl { top: 18px; left: 18px; }
+.lace-corner--tr { top: 18px; right: 18px; transform: scaleX(-1); }
+.lace-corner--bl { bottom: 18px; left: 18px; transform: scaleY(-1); }
+.lace-corner--br { bottom: 18px; right: 18px; transform: scale(-1); }
 
 /* ============================================
    Envelope Overlay
@@ -107,9 +180,11 @@ body {
   align-items: center;
   justify-content: center;
   background:
-    radial-gradient(ellipse at 30% 20%, rgba(114, 47, 55, 0.4) 0%, transparent 50%),
-    radial-gradient(ellipse at 70% 80%, rgba(92, 26, 46, 0.3) 0%, transparent 50%),
+    radial-gradient(ellipse at 30% 20%, rgba(114, 47, 55, 0.45) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 80%, rgba(92, 26, 46, 0.35) 0%, transparent 50%),
+    url('../assets/lace-pattern.svg') repeat,
     linear-gradient(160deg, var(--burgundy-deep) 0%, var(--burgundy) 40%, var(--burgundy-light) 100%);
+  background-size: auto, auto, 100px 100px, auto;
   transition: opacity 0.8s ease, visibility 0.8s ease;
   cursor: pointer;
 }
@@ -183,7 +258,7 @@ body {
   right: 15px;
   height: 140px;
   background: var(--ivory);
-  border: 1px solid rgba(201, 169, 98, 0.3);
+  border: 1px solid rgba(201, 169, 98, 0.35);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -191,6 +266,16 @@ body {
   transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.4s;
   z-index: 1;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.lace-mini-card__border {
+  position: absolute;
+  inset: 4px;
+  background: url('../assets/lace-frame-ornate.svg') center / 100% 100% no-repeat;
+  color: var(--gold);
+  opacity: 0.7;
+  pointer-events: none;
 }
 
 .envelope.opened .envelope-letter {
@@ -217,14 +302,20 @@ body {
 
 .envelope-front-left {
   left: 0;
-  background: linear-gradient(135deg, var(--lace) 0%, var(--cream) 100%);
+  background:
+    url('../assets/lace-pattern.svg') repeat,
+    linear-gradient(135deg, var(--lace) 0%, var(--cream) 100%);
+  background-size: 60px 60px, auto;
   clip-path: polygon(0 30%, 100% 60%, 100% 100%, 0 100%);
   border-left: 1px solid rgba(201, 169, 98, 0.2);
 }
 
 .envelope-front-right {
   right: 0;
-  background: linear-gradient(225deg, var(--lace) 0%, var(--cream) 100%);
+  background:
+    url('../assets/lace-pattern.svg') repeat,
+    linear-gradient(225deg, var(--lace) 0%, var(--cream) 100%);
+  background-size: 60px 60px, auto;
   clip-path: polygon(0 60%, 100% 30%, 100% 100%, 0 100%);
   border-right: 1px solid rgba(201, 169, 98, 0.2);
 }
@@ -455,14 +546,10 @@ body {
   align-items: center;
   justify-content: center;
   padding: 6rem 1.5rem 4rem;
-  background:
-    url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C9A962' fill-opacity='0.04'%3E%3Cpath d='M30 30c0-5.5 4.5-10 10-10s10 4.5 10 10-4.5 10-10 10-10-4.5-10-10zm-20 0c0-5.5 4.5-10 10-10s10 4.5 10 10-4.5 10-10 10-10-4.5-10-10z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"),
-    linear-gradient(180deg, var(--ivory) 0%, var(--cream) 100%);
+  background: transparent;
 }
 
-.hero-frame {
-  max-width: 640px;
-  width: 100%;
+.lace-invitation--hero .lace-invitation__frame {
   text-align: center;
 }
 
@@ -565,22 +652,52 @@ body {
 
 /* Sections */
 .section {
-  padding: 5rem 1.5rem;
+  padding: 3.5rem 1.5rem;
 }
 
-.section--cream {
-  background: var(--cream);
-}
-
-.section--burgundy {
-  background: linear-gradient(160deg, var(--burgundy-deep) 0%, var(--burgundy) 50%, var(--burgundy-light) 100%);
-  color: var(--text-light);
-}
-
+.section--cream,
+.section--burgundy,
 .section--lace {
-  background:
-    url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M50 10 Q60 30 80 30 Q60 50 80 70 Q60 70 50 90 Q40 70 20 70 Q40 50 20 30 Q40 30 50 10' fill='none' stroke='%23C9A962' stroke-width='0.3' opacity='0.15'/%3E%3C/svg%3E"),
-    var(--ivory);
+  background: transparent;
+  color: inherit;
+}
+
+.lace-invitation--on-dark .section-title--light {
+  color: var(--burgundy);
+}
+
+.section--burgundy .rsvp-deadline {
+  color: var(--burgundy-light);
+}
+
+.section--burgundy .rsvp-deadline strong {
+  color: var(--burgundy-deep);
+}
+
+.section--burgundy .form-group label,
+.section--burgundy .form-group legend {
+  color: var(--burgundy-light);
+}
+
+.section--burgundy .form-group input,
+.section--burgundy .form-group select,
+.section--burgundy .form-group textarea {
+  border-color: rgba(92, 26, 46, 0.25);
+  background: rgba(255, 255, 255, 0.65);
+  color: var(--text);
+}
+
+.section--burgundy .form-group input::placeholder,
+.section--burgundy .form-group textarea::placeholder {
+  color: rgba(58, 42, 34, 0.45);
+}
+
+.section--burgundy .rsvp-success h3 {
+  color: var(--burgundy);
+}
+
+.section--burgundy .rsvp-success p {
+  color: var(--text);
 }
 
 .section-inner {
@@ -613,21 +730,24 @@ body {
 }
 
 .story-card {
-  background: var(--ivory);
-  border: 1px solid rgba(201, 169, 98, 0.25);
-  padding: 2rem;
+  background: rgba(253, 248, 243, 0.65);
+  border: 1px solid rgba(201, 169, 98, 0.3);
+  padding: 1.75rem;
   position: relative;
-  box-shadow: var(--shadow-soft);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.5);
 }
 
 .story-card::before {
   content: '';
   position: absolute;
   top: 0;
-  left: 2rem;
-  right: 2rem;
-  height: 3px;
-  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  left: 1.5rem;
+  right: 1.5rem;
+  height: 28px;
+  background: url('../assets/lace-border.svg') center / contain no-repeat;
+  color: var(--gold);
+  opacity: 0.5;
+  transform: translateY(-4px);
 }
 
 .story-year {
@@ -662,21 +782,21 @@ body {
 .detail-card {
   text-align: center;
   padding: 2rem 1.5rem;
-  background: rgba(253, 248, 243, 0.08);
-  border: 1px solid rgba(201, 169, 98, 0.25);
-  backdrop-filter: blur(4px);
+  background: rgba(253, 248, 243, 0.55);
+  border: 1px solid rgba(201, 169, 98, 0.35);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.4);
 }
 
 .detail-icon {
   font-size: 1.5rem;
-  color: var(--gold-light);
+  color: var(--gold);
   margin-bottom: 1rem;
 }
 
 .detail-card h3 {
   font-family: var(--font-display);
   font-size: 1.4rem;
-  color: var(--ivory);
+  color: var(--burgundy);
   margin-bottom: 0.75rem;
   font-weight: 500;
 }
@@ -684,8 +804,13 @@ body {
 .detail-time {
   font-family: var(--font-display);
   font-style: italic;
-  color: var(--gold-light);
+  color: var(--burgundy-light);
   margin-bottom: 0.5rem;
+}
+
+.detail-card .detail-address {
+  color: var(--text);
+  opacity: 0.85;
 }
 
 .detail-venue {
@@ -702,9 +827,10 @@ body {
 
 .map-placeholder {
   text-align: center;
-  margin-top: 3rem;
+  margin-top: 2.5rem;
   padding: 2rem;
-  border: 1px dashed rgba(201, 169, 98, 0.3);
+  border: 1px dashed rgba(201, 169, 98, 0.45);
+  background: rgba(253, 248, 243, 0.4);
 }
 
 .map-placeholder p {
@@ -712,7 +838,17 @@ body {
   font-size: 1.2rem;
   font-style: italic;
   margin-bottom: 1rem;
-  color: var(--gold-light);
+  color: var(--burgundy);
+}
+
+.btn--outline-light {
+  color: var(--burgundy);
+  border-color: rgba(92, 26, 46, 0.35);
+}
+
+.btn--outline-light:hover {
+  background: rgba(92, 26, 46, 0.06);
+  border-color: var(--burgundy);
 }
 
 /* Schedule */
@@ -748,7 +884,7 @@ body {
   top: 1.75rem;
   font-size: 0.6rem;
   color: var(--gold);
-  background: var(--cream);
+  background: var(--ivory);
   padding: 2px;
 }
 
@@ -777,11 +913,11 @@ body {
 /* Dress Code */
 .dress-code-card {
   text-align: center;
-  padding: 2.5rem 2rem;
-  background: var(--ivory);
-  border: 1px solid rgba(201, 169, 98, 0.3);
-  box-shadow: var(--shadow-soft);
-  margin-top: 1rem;
+  padding: 2rem 1.5rem 0.5rem;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  margin-top: 0.5rem;
 }
 
 .dress-code-heading {
@@ -932,17 +1068,6 @@ fieldset.form-group {
   box-shadow: 0 6px 20px rgba(201, 169, 98, 0.4);
 }
 
-.btn--outline-light {
-  background: transparent;
-  color: var(--ivory);
-  border: 1px solid rgba(201, 169, 98, 0.5);
-}
-
-.btn--outline-light:hover {
-  background: rgba(253, 248, 243, 0.1);
-  border-color: var(--gold);
-}
-
 /* RSVP Success */
 .rsvp-success {
   text-align: center;
@@ -974,9 +1099,23 @@ fieldset.form-group {
 /* Footer */
 .site-footer {
   text-align: center;
-  padding: 3rem 1.5rem;
-  background: var(--burgundy-deep);
+  padding: 3rem 1.5rem 4rem;
+  background: transparent;
   color: var(--text-light);
+  position: relative;
+}
+
+.site-footer::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 0%, rgba(20, 5, 12, 0.4) 100%);
+  pointer-events: none;
+}
+
+.site-footer > * {
+  position: relative;
+  z-index: 1;
 }
 
 .footer-names {
@@ -1068,13 +1207,18 @@ fieldset.form-group {
     transform: rotate(-45deg) translate(5px, -5px);
   }
 
-  .lace-frame {
-    padding: 2rem 1.25rem;
+  .lace-invitation__frame {
+    padding: 2.5rem 1.25rem 2rem;
   }
 
   .lace-corner {
-    width: 50px;
-    height: 50px;
+    width: 60px;
+    height: 60px;
+  }
+
+  .lace-medallion {
+    width: 160px;
+    height: 44px;
   }
 
   .schedule-list::before {

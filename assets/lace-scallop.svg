@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 24" fill="none" preserveAspectRatio="none">
+  <path d="M0 12 Q10 0 20 12 Q30 24 40 12 Q50 0 60 12 Q70 24 80 12 Q90 0 100 12 Q110 24 120 12 Q130 0 140 12 Q150 24 160 12 Q170 0 180 12 Q190 24 200 12 Q210 0 220 12 Q230 24 240 12 Q250 0 260 12 Q270 24 280 12 Q290 0 300 12 Q310 24 320 12 Q330 0 340 12 Q350 24 360 12 Q370 0 380 12 Q390 24 400 12 L400 24 L0 24 Z" fill="currentColor" opacity="0.15"/>
+  <path d="M0 12 Q10 2 20 12 Q30 22 40 12 Q50 2 60 12 Q70 22 80 12 Q90 2 100 12 Q110 22 120 12 Q130 2 140 12 Q150 22 160 12 Q170 2 180 12 Q190 22 200 12 Q210 2 220 12 Q230 22 240 12 Q250 2 260 12 Q270 22 280 12 Q290 2 300 12 Q310 22 320 12 Q330 2 340 12 Q350 22 360 12 Q370 2 380 12 Q390 22 400 12" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.55"/>
+  <path d="M10 12 Q15 8 20 12 Q25 16 30 12 Q35 8 40 12" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.35"/>
+  <path d="M90 12 Q95 8 100 12 Q105 16 110 12 Q115 8 120 12" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.35"/>
+  <path d="M170 12 Q175 8 180 12 Q185 16 190 12 Q195 8 200 12" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.35"/>
+  <path d="M250 12 Q255 8 260 12 Q265 16 270 12 Q275 8 280 12" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.35"/>
+  <path d="M330 12 Q335 8 340 12 Q345 16 350 12 Q355 8 360 12" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.35"/>
+</svg>

@@ -1,10 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
-  <path d="M0 0 L0 40 Q0 20 20 20 Q40 0 60 0" stroke="currentColor" stroke-width="1" fill="none" opacity="0.7"/>
-  <path d="M0 0 L40 0 Q20 0 20 20 Q0 40 0 60" stroke="currentColor" stroke-width="1" fill="none" opacity="0.7"/>
-  <path d="M5 5 L5 30 Q5 18 18 18 Q30 5 45 5" stroke="currentColor" stroke-width="0.6" fill="none" opacity="0.5"/>
-  <path d="M5 5 L30 5 Q18 5 18 18 Q5 30 5 45" stroke="currentColor" stroke-width="0.6" fill="none" opacity="0.5"/>
-  <circle cx="25" cy="25" r="3" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.6"/>
-  <circle cx="25" cy="25" r="1.5" fill="currentColor" opacity="0.4"/>
-  <path d="M15 35 Q25 25 35 35" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.4"/>
-  <path d="M35 15 Q25 25 35 35" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none">
+  <!-- Outer corner arc -->
+  <path d="M0 0 L0 55 Q0 28 28 28 Q55 0 80 0" stroke="currentColor" stroke-width="1.1" fill="none" opacity="0.85"/>
+  <path d="M0 0 L55 0 Q28 0 28 28 Q0 55 0 80" stroke="currentColor" stroke-width="1.1" fill="none" opacity="0.85"/>
+  <!-- Inner filigree -->
+  <path d="M8 8 L8 42 Q8 24 24 24 Q42 8 58 8" stroke="currentColor" stroke-width="0.7" fill="none" opacity="0.6"/>
+  <path d="M8 8 L42 8 Q24 8 24 24 Q8 42 8 58" stroke="currentColor" stroke-width="0.7" fill="none" opacity="0.6"/>
+  <!-- Floral medallion -->
+  <circle cx="32" cy="32" r="14" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.65"/>
+  <circle cx="32" cy="32" r="7" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.45"/>
+  <circle cx="32" cy="32" r="2.5" fill="currentColor" opacity="0.5"/>
+  <path d="M32 18 L32 46 M18 32 L46 32" stroke="currentColor" stroke-width="0.4" opacity="0.35"/>
+  <path d="M22 22 Q32 28 42 22 M22 42 Q32 36 42 42 M22 22 Q28 32 22 42 M42 22 Q36 32 42 42" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.3"/>
+  <!-- Scrolling vine -->
+  <path d="M12 55 Q22 48 32 55 Q42 62 55 55" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.45"/>
+  <path d="M55 12 Q48 22 55 32 Q62 42 55 55" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.45"/>
+  <circle cx="12" cy="12" r="2" fill="currentColor" opacity="0.35"/>
+  <circle cx="55" cy="12" r="1.5" fill="currentColor" opacity="0.3"/>
+  <circle cx="12" cy="55" r="1.5" fill="currentColor" opacity="0.3"/>
+  <!-- Petal details -->
+  <path d="M20 65 Q32 58 45 65" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.35"/>
+  <path d="M65 20 Q58 32 65 45" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.35"/>
 </svg>

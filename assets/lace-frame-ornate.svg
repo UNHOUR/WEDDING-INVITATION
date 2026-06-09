@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 700" fill="none" preserveAspectRatio="none">
+  <!-- Outer scalloped lace edge -->
+  <path d="M20 30 Q25 15 35 25 Q45 10 55 25 Q65 10 75 25 Q85 10 95 25 Q105 10 115 25 Q125 10 135 25 Q145 10 155 25 Q165 10 175 25 Q185 10 195 25 Q205 10 215 25 Q225 10 235 25 Q245 10 255 25 Q265 10 275 25 Q285 10 295 25 Q305 10 315 25 Q325 10 335 25 Q345 10 355 25 Q365 10 375 25 Q385 10 395 25 Q405 10 415 25 Q425 10 435 25 Q445 10 455 25 Q465 10 475 25 Q485 15 480 30 L480 670 Q485 685 475 675 Q465 690 455 675 Q445 690 435 675 Q425 690 415 675 Q405 690 395 675 Q385 690 375 675 Q365 690 355 675 Q345 690 335 675 Q325 690 315 675 Q305 690 295 675 Q285 690 275 675 Q265 690 255 675 Q245 690 235 675 Q225 690 215 675 Q205 690 195 675 Q185 690 175 675 Q165 690 155 675 Q145 690 135 675 Q125 690 115 675 Q105 690 95 675 Q85 690 75 675 Q65 690 55 675 Q45 690 35 675 Q25 685 20 670 Z" stroke="currentColor" stroke-width="1.2" fill="none" opacity="0.85"/>
+  <!-- Inner filigree border -->
+  <rect x="32" y="42" width="436" height="616" rx="2" stroke="currentColor" stroke-width="0.6" fill="none" opacity="0.5"/>
+  <rect x="40" y="50" width="420" height="600" rx="1" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.35"/>
+  <!-- Corner flourishes -->
+  <g opacity="0.7">
+    <path d="M50 50 Q70 50 70 70 Q50 70 50 90 Q50 70 70 70" stroke="currentColor" stroke-width="0.8" fill="none"/>
+    <path d="M50 50 Q50 70 70 70" stroke="currentColor" stroke-width="0.5" fill="none"/>
+    <circle cx="60" cy="60" r="4" stroke="currentColor" stroke-width="0.6" fill="none"/>
+    <circle cx="60" cy="60" r="1.5" fill="currentColor" opacity="0.5"/>
+    <path d="M45 75 Q60 65 75 75 Q60 85 45 75" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.6"/>
+  </g>
+  <g opacity="0.7" transform="translate(500,0) scale(-1,1)">
+    <path d="M50 50 Q70 50 70 70 Q50 70 50 90 Q50 70 70 70" stroke="currentColor" stroke-width="0.8" fill="none"/>
+    <circle cx="60" cy="60" r="4" stroke="currentColor" stroke-width="0.6" fill="none"/>
+    <circle cx="60" cy="60" r="1.5" fill="currentColor" opacity="0.5"/>
+    <path d="M45 75 Q60 65 75 75 Q60 85 45 75" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.6"/>
+  </g>
+  <g opacity="0.7" transform="translate(0,700) scale(1,-1)">
+    <path d="M50 50 Q70 50 70 70 Q50 70 50 90 Q50 70 70 70" stroke="currentColor" stroke-width="0.8" fill="none"/>
+    <circle cx="60" cy="60" r="4" stroke="currentColor" stroke-width="0.6" fill="none"/>
+    <circle cx="60" cy="60" r="1.5" fill="currentColor" opacity="0.5"/>
+    <path d="M45 75 Q60 65 75 75 Q60 85 45 75" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.6"/>
+  </g>
+  <g opacity="0.7" transform="translate(500,700) scale(-1,-1)">
+    <path d="M50 50 Q70 50 70 70 Q50 70 50 90 Q50 70 70 70" stroke="currentColor" stroke-width="0.8" fill="none"/>
+    <circle cx="60" cy="60" r="4" stroke="currentColor" stroke-width="0.6" fill="none"/>
+    <circle cx="60" cy="60" r="1.5" fill="currentColor" opacity="0.5"/>
+    <path d="M45 75 Q60 65 75 75 Q60 85 45 75" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.6"/>
+  </g>
+  <!-- Side lace filigree -->
+  <path d="M32 120 Q28 140 32 160 Q28 180 32 200 Q28 220 32 240 Q28 260 32 280 Q28 300 32 320 Q28 340 32 360 Q28 380 32 400 Q28 420 32 440 Q28 460 32 480 Q28 500 32 520 Q28 540 32 560 Q28 580 32 600" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.4"/>
+  <path d="M468 120 Q472 140 468 160 Q472 180 468 200 Q472 220 468 240 Q472 260 468 280 Q472 300 468 320 Q472 340 468 360 Q472 380 468 400 Q472 420 468 440 Q472 460 468 480 Q472 500 468 520 Q472 540 468 560 Q472 580 468 600" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.4"/>
+  <!-- Top center medallion -->
+  <ellipse cx="250" cy="55" rx="35" ry="12" stroke="currentColor" stroke-width="0.6" fill="none" opacity="0.5"/>
+  <path d="M230 55 Q250 40 270 55 Q250 70 230 55" stroke="currentColor" stroke-width="0.7" fill="none" opacity="0.6"/>
+  <circle cx="250" cy="55" r="3" fill="currentColor" opacity="0.4"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" fill="none">
+  <path d="M100 8 Q115 20 130 8 Q145 20 160 8 Q175 20 190 8" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.7"/>
+  <path d="M10 40 Q30 25 50 40 Q70 55 90 40 Q110 25 130 40 Q150 55 170 40 Q190 25 200 40" stroke="currentColor" stroke-width="0.9" fill="none" opacity="0.8"/>
+  <path d="M30 40 Q50 30 70 40 Q90 50 110 40 Q130 30 150 40 Q170 50 190 40" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.5"/>
+  <ellipse cx="100" cy="40" rx="18" ry="18" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.7"/>
+  <ellipse cx="100" cy="40" rx="10" ry="10" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.5"/>
+  <circle cx="100" cy="40" r="3" fill="currentColor" opacity="0.6"/>
+  <path d="M100 22 L100 58 M82 40 L118 40" stroke="currentColor" stroke-width="0.4" opacity="0.4"/>
+  <path d="M88 28 Q100 35 112 28 M88 52 Q100 45 112 52 M88 28 Q95 40 88 52 M112 28 Q105 40 112 52" stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.35"/>
+  <circle cx="50" cy="40" r="2" fill="currentColor" opacity="0.4"/>
+  <circle cx="150" cy="40" r="2" fill="currentColor" opacity="0.4"/>
+  <circle cx="25" cy="40" r="1.5" fill="currentColor" opacity="0.3"/>
+  <circle cx="175" cy="40" r="1.5" fill="currentColor" opacity="0.3"/>
+  <path d="M100 58 Q100 68 100 72" stroke="currentColor" stroke-width="0.6" fill="none" opacity="0.5"/>
+  <path d="M92 65 Q100 72 108 65" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.4"/>
+</svg>

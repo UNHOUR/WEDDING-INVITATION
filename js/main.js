@@ -126,7 +126,7 @@
   // ── Scroll Reveal ────────────────────────────────────────────
   function initScrollReveal() {
     const revealElements = document.querySelectorAll(
-      '.story-card, .detail-card, .schedule-item, .dress-code-card, .rsvp-form'
+      '.lace-invitation, .story-card, .detail-card, .schedule-item, .dress-code-card, .rsvp-form'
     );
 
     revealElements.forEach((el) => el.classList.add('reveal'));
