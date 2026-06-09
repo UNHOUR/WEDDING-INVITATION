@@ -13,13 +13,46 @@ An elegant, burgundy-and-lace wedding invitation website inspired by classic Can
 
 ## Quick Start
 
-Open `index.html` in a browser, or serve locally:
+**1. Pull the latest code** (the site files are on the `main` branch):
 
 ```bash
+git pull origin main
+```
+
+**2. Start a local server** from the project folder:
+
+```bash
+# Mac / Linux
+chmod +x start.sh
+./start.sh
+
+# Windows
+start.bat
+
+# Or with npm
+npm start
+
+# Or manually (use python on Windows if python3 is not found)
 python3 -m http.server 8080
 ```
 
-Then visit [http://localhost:8080](http://localhost:8080).
+**3. Open in your browser:** [http://localhost:8080](http://localhost:8080)
+
+Click the envelope to open the invitation.
+
+### No server? Open the file directly
+
+You can also double-click `index.html` in your file browser. The envelope will auto-open after a moment.
+
+## Troubleshooting
+
+| Problem | Fix |
+|---------|-----|
+| Blank page or directory listing | Run the server **from the project folder** that contains `index.html` |
+| `index.html` not found | Run `git pull origin main` — site files must be on `main` |
+| `python3` not found (Windows) | Use `python -m http.server 8080` or run `start.bat` |
+| Page stuck on envelope | Click the envelope, or press Enter while it is focused |
+| Port already in use | Use a different port: `./start.sh 3000` |
 
 ## Customization
 
@@ -36,5 +69,8 @@ Edit `index.html` to change:
 ├── index.html          # Main invitation page
 ├── css/styles.css      # Lace theme & animations
 ├── js/main.js          # Envelope, countdown, RSVP, music
-└── assets/             # Lace SVG decorations
+├── assets/             # Lace SVG decorations
+├── start.sh            # Mac/Linux start script
+├── start.bat           # Windows start script
+└── package.json        # npm start alternative
 ```

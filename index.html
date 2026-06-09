@@ -13,7 +13,14 @@
 <body>
 
   <!-- Envelope Reveal Overlay -->
-  <div id="envelope-overlay" class="envelope-overlay" role="dialog" aria-label="Open wedding invitation">
+  <noscript>
+    <style>
+      .envelope-overlay { display: none !important; }
+      .main-site { opacity: 1 !important; pointer-events: auto !important; }
+    </style>
+  </noscript>
+
+  <div id="envelope-overlay" class="envelope-overlay" role="dialog" aria-label="Open wedding invitation" tabindex="0">
     <div class="envelope-scene">
       <div class="envelope-monogram" aria-hidden="true">
         <span class="monogram-letter">V</span>
