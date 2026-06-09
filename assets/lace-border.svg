@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 80" fill="none" preserveAspectRatio="none">
+  <path d="M0 40 Q10 20 20 40 Q30 60 40 40 Q50 20 60 40 Q70 60 80 40 Q90 20 100 40 Q110 60 120 40 Q130 20 140 40 Q150 60 160 40 Q170 20 180 40 Q190 60 200 40 Q210 20 220 40 Q230 60 240 40 Q250 20 260 40 Q270 60 280 40 Q290 20 300 40 Q310 60 320 40 Q330 20 340 40 Q350 60 360 40 Q370 20 380 40 Q390 60 400 40" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.6"/>
+  <path d="M0 50 Q8 35 16 50 Q24 65 32 50 Q40 35 48 50 Q56 65 64 50 Q72 35 80 50 Q88 65 96 50 Q104 35 112 50 Q120 65 128 50 Q136 35 144 50 Q152 65 160 50 Q168 35 176 50 Q184 65 192 50 Q200 35 208 50 Q216 65 224 50 Q232 35 240 50 Q248 65 256 50 Q264 35 272 50 Q280 65 288 50 Q296 35 304 50 Q312 65 320 50 Q328 35 336 50 Q344 65 352 50 Q360 35 368 50 Q376 65 384 50 Q392 35 400 50" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.4"/>
+  <circle cx="20" cy="40" r="2" fill="currentColor" opacity="0.5"/>
+  <circle cx="60" cy="40" r="2" fill="currentColor" opacity="0.5"/>
+  <circle cx="100" cy="40" r="2" fill="currentColor" opacity="0.5"/>
+  <circle cx="140" cy="40" r="2" fill="currentColor" opacity="0.5"/>
+  <circle cx="180" cy="40" r="2" fill="currentColor" opacity="0.5"/>
+  <circle cx="220" cy="40" r="2" fill="currentColor" opacity="0.5"/>
+  <circle cx="260" cy="40" r="2" fill="currentColor" opacity="0.5"/>
+  <circle cx="300" cy="40" r="2" fill="currentColor" opacity="0.5"/>
+  <circle cx="340" cy="40" r="2" fill="currentColor" opacity="0.5"/>
+  <circle cx="380" cy="40" r="2" fill="currentColor" opacity="0.5"/>
+</svg>
