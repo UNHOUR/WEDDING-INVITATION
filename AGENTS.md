@@ -4,9 +4,14 @@ Guidance for AI agents working in this repository.
 
 ## Project status
 
-**WEDDING-INVITATION** is a greenfield repository. As of the initial commit, it contains only `README.md` with the project title. There is no application source, dependency manifest, build configuration, or test suite yet.
+**WEDDING-INVITATION** is a static wedding invitation site built with Vite (HTML + CSS).
 
-When application code is added, re-scan the repo for `package.json`, `docker-compose.yml`, `Makefile`, or other tooling and update this file with concrete run/test instructions.
+| Command | Purpose |
+|---------|---------|
+| `pnpm install` | Install dependencies |
+| `pnpm dev` | Dev server at http://localhost:5173 |
+| `pnpm build` | Production build to `dist/` |
+| `pnpm preview` | Preview production build |
 
 ## Cursor Cloud specific instructions
 
@@ -14,9 +19,9 @@ When application code is added, re-scan the repo for `package.json`, `docker-com
 
 | Service | Required | Notes |
 |---------|----------|-------|
-| Application / dev server | N/A | No app code exists yet |
-| Database | N/A | Not configured |
-| Docker | N/A | Not used by this repo currently |
+| Vite dev server | **Yes** | `pnpm dev` — port **5173** |
+| Database | N/A | Not used |
+| Docker | N/A | Not used |
 
 ### VM baseline (already available)
 
@@ -26,21 +31,15 @@ The cloud VM includes:
 - **Node.js** v22 + **npm** + **pnpm**
 - **Python** 3.12
 
-No dependency installation is required until a manifest (e.g. `package.json`, `requirements.txt`) is added to the repo.
-
-### Update script
-
-The VM startup update script is a no-op (`true`) because there are no project dependencies to refresh. Once dependencies exist, replace it with the appropriate install command (e.g. `pnpm install`, `pip install -r requirements.txt`).
+Run `pnpm install` on VM startup (see update script).
 
 ### Lint / test / run
 
-Not applicable until application code and tooling are added. After scaffolding:
-
-1. Check `README.md` and any `package.json` / `Makefile` scripts for canonical commands.
-2. Document the dev server port and any required environment variables here.
-3. Run lint and tests before marking work complete.
+- **Run:** `pnpm dev` (binds `0.0.0.0:5173` when using `--host 0.0.0.0`)
+- **Build:** `pnpm build`
+- No linter or test suite configured yet.
 
 ### Gotchas
 
-- Do not assume a framework (React, Next.js, etc.) until manifests and source files are present.
+- `pnpm` may ignore `esbuild` postinstall scripts until approved; if Vite fails to start, run `pnpm approve-builds` and allow `esbuild`.
 - The remote is `https://github.com/UNHOUR/WEDDING-INVITATION` on branch `main`.
